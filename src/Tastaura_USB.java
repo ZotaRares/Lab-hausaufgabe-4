@@ -24,7 +24,7 @@ public class Tastaura_USB {
         return max;
     }
 
-    public int expensiveOnBudget(int[] usbs, int budget){
+    public int expensiveOnBudgetUSB(int[] usbs, int budget){
         int max = Integer.MIN_VALUE;
         for(int usb : usbs){
             if(usb > max && budget > usb){
@@ -34,5 +34,22 @@ public class Tastaura_USB {
         return max;
     }
 
+    public static int getMaxMoneySpent(int[] keyboards, int[] usbs, int budget) {
+        int maxSpent = -1; // if he can't buy both
 
-}
+        for (int k : keyboards) {
+            for (int u : usbs) {
+                int total = k + u;
+                if (total <= budget && total > maxSpent) {
+                    maxSpent = total; // update the best combination
+                }
+            }
+        }
+
+        return maxSpent;
+    }
+
+    }
+
+
+
