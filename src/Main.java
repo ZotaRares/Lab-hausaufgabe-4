@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
-public class Main {
-     static void main() {
+
+      void main() {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Markuses budget: ");
@@ -40,4 +40,4 @@ public class Main {
 
         sc.close();
     }
-}
+
